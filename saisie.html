@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Saisie des coordonnees</title>
+</head>
+<body>
+    <form action="connexion.php" method="post">
+        <fieldset style="width: 500px;">
+            <legend><strong>Vos coordonnees</strong></legend>
+
+            <table>
+                <tr>
+                    <td><label for="nom">Nom :</label></td>
+                    <td><input type="text" name="nom" id="nom"></td>
+                </tr>
+                <tr>
+                    <td><label for="prenom">Prénom :</label></td>
+                    <td><input type="text" name="prenom" id="prenom"></td>
+                </tr>
+                <tr>
+                    <td><label for="datnais">Date de naissance :</label></td>
+                    <td><input type="date" name="datnais" id="datnais"></td>
+                </tr>
+                <tr>
+                    <td><label for="ville">Ville :</label></td>
+                    <td><input type="text" name="ville" id="ville"></td>
+                </tr>
+                <tr>
+                    <td>Sexe :</td>
+                    <td>
+                        <input type="radio" name="sexe" id="masculin" value="M" checked>
+                        <label for="masculin">M</label>
+                        <input type="radio" name="sexe" id="feminin" value="F">
+                        <label for="feminin">F</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="codfil">Filière :</label></td>
+                    <td>
+                        <select name="codfil" id="codfil">
+                            <option value="SIL">SIL</option>
+                            <option value="RIT">RIT</option>
+                            <option value="AGRO">AGRO</option>
+                            <option value="AGE">AGE</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><input type="reset" value="Effacer"></td>
+                    <td><input type="submit" value="Enregistrer"></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>

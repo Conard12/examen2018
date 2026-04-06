@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Recherche des candidats</title>
+</head>
+<body>
+    <form action="connexion.inc.php" method="post">
+        <fieldset style="width: 700px;">
+            <legend><strong>Rechercher les candidats d'une filière</strong></legend>
+
+            <table>
+                <tr>
+                    <td><label for="codfil">Dans la filière :</label></td>
+                    <td>
+                        <select name="codfil" id="codfil">
+                            <option value="">-- Choisir --</option>
+                            <option value="SIL">SIL</option>
+                            <option value="RIT">RIT</option>
+                            <option value="AGRO">AGRO</option>
+                            <option value="AGE">AGE</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Envoyer</td>
+                    <td><input type="submit" value="OK"></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>
